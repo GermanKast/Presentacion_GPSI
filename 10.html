@@ -1,0 +1,261 @@
+<html lang="en">
+  <head>
+    <meta
+      content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"
+      name="viewport"
+    />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Presupuesto Maestro del Proyecto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      #page_container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #ffffff;
+        position: relative;
+        overflow: hidden;
+        margin: 0 auto;
+        font-family: "Noto Sans SC", sans-serif;
+      }
+
+      .logo-text {
+        color: #127712;
+      }
+      .sub-logo-text {
+        color: #64748b;
+      }
+
+      .bg-lines {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: radial-gradient(#e2e8f0 1.5px, transparent 1.5px);
+        background-size: 40px 40px;
+        opacity: 0.5;
+        z-index: 0;
+      }
+
+      .pillar-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 24px;
+        padding: 32px;
+        height: 240px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+      }
+
+      .card-no {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 40px;
+        font-weight: 800;
+        color: #e2e8f0;
+        z-index: 0;
+        user-select: none;
+      }
+
+      .icon-box {
+        width: 50px;
+        height: 50px;
+        background: #2563eb;
+        color: #ffffff;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .pillar-title {
+        font-size: 19px;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 12px;
+        position: relative;
+        z-index: 1;
+      }
+      .pillar-desc {
+        font-size: 14px;
+        color: #64748b;
+        line-height: 1.6;
+        position: relative;
+        z-index: 1;
+        font-weight: 400;
+      }
+
+      .button_tag {
+        background: none;
+        border: none;
+        outline: none;
+        cursor: pointer;
+      }
+      .clickable_source_tag {
+        width: 1rem;
+        height: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="" id="page_container">
+      <div class="bg-lines"></div>
+      <div class="absolute top-12 right-16 z-20 flex items-center gap-4">
+        <div class="text-4xl logo-text">
+          <i class="fa-brands fa-pagelines"></i>
+        </div>
+        <div class="flex flex-col items-start">
+          <h6
+            class="text-sm font-bold tracking-widest uppercase logo-text title-font"
+          >
+            AgroGestión S.A.S
+          </h6>
+          <p
+            class="text-[10px] sub-logo-text tracking-widest uppercase font-medium"
+          >
+            Productos Agrícolas de Excelencia
+          </p>
+        </div>
+      </div>
+      <div
+        class="grid grid-cols-12 h-full px-24 items-center gap-16 relative z-10"
+        style="padding-top: 40px; padding-bottom: 40px"
+      >
+        <div class="col-span-4">
+          <div class="space-y-8">
+            <div class="w-16 h-1 bg-[#2563EB]"></div>
+            <div class="" style="position: relative">
+              <span
+                class=""
+                style="
+                  font-size: 12px;
+                  font-weight: 800;
+                  color: rgb(59, 130, 246);
+                  text-transform: uppercase;
+                "
+              >
+                Finanzas de Proyecto
+              </span>
+              <h1
+                class=""
+                style="
+                  font-size: 46px;
+                  font-weight: 800;
+                  color: rgb(15, 23, 42);
+                  line-height: 1.1;
+                  margin-top: 16px;
+                "
+              >
+                <span> Presupuesto </span>
+                <br class="" />
+                <span class="" style="color: rgb(37, 99, 235)"> Maestro </span>
+              </h1>
+            </div>
+            <p
+              class=""
+              style="
+                font-size: 18px;
+                color: rgb(100, 116, 139);
+                line-height: 1.6;
+                font-weight: 400;
+              "
+            >
+              <span> Inversi&oacute;n total estimada: </span>
+              <br class="" />
+              <strong class="" style="color: rgb(37, 99, 235); font-size: 28px">
+                $68.000.000 COP
+              </strong>
+            </p>
+          </div>
+        </div>
+        <div class="col-span-8 grid grid-cols-2 gap-8" style="height: 550px">
+          <div class="pillar-card self-start">
+            <span class="card-no"> 01 </span>
+            <div class="icon-box">
+              <i class="fa-solid fa-laptop"> </i>
+            </div>
+            <h4 class="pillar-title">CAPEX (51.50%)</h4>
+            <p class="pillar-desc">
+              $35.000.000 COP para la adquisici&oacute;n de 10 laptops
+              corporativos de alta gama.
+            </p>
+          </div>
+          <div class="pillar-card self-end">
+            <span class="card-no"> 02 </span>
+            <div class="icon-box">
+              <i class="fa-solid fa-key"> </i>
+            </div>
+            <h4 class="pillar-title">OPEX (7.30%)</h4>
+            <p class="pillar-desc">
+              $5.000.000 COP destinados al licenciamiento MDM anual para
+              gesti&oacute;n m&oacute;vil.
+            </p>
+          </div>
+          <div class="pillar-card self-start">
+            <span class="card-no"> 03 </span>
+            <div class="icon-box">
+              <i class="fa-solid fa-user-tie"> </i>
+            </div>
+            <h4 class="pillar-title">Mano de Obra (26.2%)</h4>
+            <p class="pillar-desc">
+              $17.800.000 COP para servicios de consultor&iacute;a y
+              configuraci&oacute;n t&eacute;cnica especializada.
+            </p>
+          </div>
+          <div class="pillar-card self-end">
+            <span class="card-no"> 04 </span>
+            <div class="icon-box">
+              <i class="fa-solid fa-shield-virus"> </i>
+            </div>
+            <h4 class="pillar-title">Reserva (15%)</h4>
+            <p class="pillar-desc">
+              $10.200.000 COP para fondos de contingencia y mitigaci&oacute;n de
+              riesgos conocidos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("keydown", function (event) {
+        var path = window.location.pathname;
+        var currentFile = path.substring(path.lastIndexOf("/") + 1);
+        var currentNum = parseInt(currentFile.replace(".html", ""));
+        if (isNaN(currentNum)) currentNum = 1;
+
+        if (event.key === "ArrowRight") {
+          var nextNum = currentNum + 1;
+          if (nextNum <= 12) {
+            window.location.href = nextNum + ".html";
+          }
+        } else if (event.key === "ArrowLeft") {
+          var prevNum = currentNum - 1;
+          if (prevNum >= 1) {
+            window.location.href = prevNum + ".html";
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

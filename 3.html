@@ -1,0 +1,226 @@
+<html lang="en">
+  <head>
+    <meta
+      content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no"
+      name="viewport"
+    />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contexto del Proyecto - AgroGestión S.A.S</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      #page_container {
+        width: 1280px;
+        height: 720px;
+        background-color: #ffffff;
+        position: relative;
+        overflow: hidden;
+        margin: 0 auto;
+        font-family: "Noto Sans SC", sans-serif;
+      }
+
+      .logo-text {
+        color: #127712;
+      }
+      .sub-logo-text {
+        color: #64748b;
+      }
+
+      .title-main {
+        color: #1e2b9d;
+        font-weight: 800;
+      }
+
+      .title-accent {
+        color: #3b82f6;
+        font-weight: 800;
+      }
+
+      /* Contenedor de contexto */
+      .context-item {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 24px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        border: 1px solid #e2e8f0;
+        position: relative;
+        transition: all 0.3s ease;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      }
+
+      .context-item:hover {
+        border-color: #2563eb;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      }
+
+      .icon-container {
+        width: 40px;
+        height: 40px;
+        background: #eff6ff;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #2563eb;
+        font-size: 18px;
+        margin-bottom: 4px;
+      }
+
+      .section-label {
+        color: #64748b;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .section-title {
+        color: #0f172a;
+        font-weight: 800;
+        font-size: 18px;
+        line-height: 1.2;
+      }
+
+      .section-text {
+        color: #475569;
+        font-size: 14px;
+        line-height: 1.5;
+        font-weight: 400;
+      }
+
+      .vertical-accent {
+        width: 4px;
+        height: 60px;
+        background: #1e2b9d;
+        border-radius: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="" id="page_container">
+      <div class="absolute top-10 right-16 z-20 flex items-center gap-4">
+        <div class="text-3xl logo-text">
+          <i class="fa-brands fa-pagelines"></i>
+        </div>
+        <div class="flex flex-col items-start">
+          <h6 class="text-sm font-bold tracking-widest uppercase logo-text">
+            AgroGestión S.A.S
+          </h6>
+          <p
+            class="text-[9px] sub-logo-text tracking-widest uppercase font-normal"
+          >
+            Productos Agrícolas de Excelencia
+          </p>
+        </div>
+      </div>
+      <div class="absolute top-16 left-24">
+        <div class="flex items-center gap-6">
+          <div class="vertical-accent"></div>
+          <div class="">
+            <span
+              class="text-xs font-black tracking-[0.4em] text-blue-500 uppercase"
+            >
+              Diagnóstico Inicial
+            </span>
+            <h1 class="text-5xl title-main leading-tight mt-1">
+              Contexto del Proyecto y
+              <span class="title-accent">Realidad Colombiana</span>
+            </h1>
+          </div>
+        </div>
+      </div>
+      <div class="absolute top-48 w-full px-24">
+        <div class="grid grid-cols-2 gap-x-12 gap-y-8">
+          <div class="context-item">
+            <div class="icon-container">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+            <p class="section-label">Contexto 01</p>
+            <h4 class="section-title">La Problemática Nacional</h4>
+            <p class="section-text">
+              Las empresas priorizan exclusivamente producir y vender. La
+              infraestructura tecnológica y la Seguridad de la Información son
+              ignoradas al no considerarse "necesidades iniciales".
+            </p>
+          </div>
+
+          <div class="context-item">
+            <div class="icon-container">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <p class="section-label">Contexto 02</p>
+            <h4 class="section-title">El Dato (DANE & CINTEL)</h4>
+            <p class="section-text">
+              El histórico ENTIC y el Índice de Madurez Digital revelan que más
+              del 50% de las empresas colombianas muestran graves rezagos
+              tecnológicos y operan sin políticas de ciberseguridad.
+            </p>
+          </div>
+
+          <div class="context-item">
+            <div class="icon-container">
+              <i class="fa-solid fa-building-wheat"></i>
+            </div>
+            <p class="section-label">Contexto 03</p>
+            <h4 class="section-title">El Caso AgroGestión S.A.S.</h4>
+            <p class="section-text">
+              Fiel reflejo de la realidad nacional. Presenta alto desarrollo
+              económico (10 centros de acopio rural activos), pero creció sin
+              estructurar un área TIC ni de Seguridad de la Información.
+            </p>
+          </div>
+
+          <div class="context-item">
+            <div class="icon-container">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <p class="section-label">Contexto 04</p>
+            <h4 class="section-title">La Consecuencia</h4>
+            <p class="section-text">
+              Crecer operativamente sin base tecnológica obliga a adoptar
+              prácticas altamente riesgosas para sostener el negocio, como el
+              uso informal de dispositivos personales (BYOD).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("keydown", function (event) {
+        var path = window.location.pathname;
+        var currentFile = path.substring(path.lastIndexOf("/") + 1);
+        var currentNum = parseInt(currentFile.replace(".html", ""));
+        if (isNaN(currentNum)) currentNum = 1;
+
+        if (event.key === "ArrowRight") {
+          var nextNum = currentNum + 1;
+          if (nextNum <= 12) {
+            window.location.href = nextNum + ".html";
+          }
+        } else if (event.key === "ArrowLeft") {
+          var prevNum = currentNum - 1;
+          if (prevNum >= 1) {
+            window.location.href = prevNum + ".html";
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
